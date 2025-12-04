@@ -1,0 +1,9 @@
+<script>start("/Users/omarshah/Downloads/Project_Source1/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("guess_simulator","guess_simulator",1,288,"288 B",1764699112,"02/12/2025, 23:41:52");</script>
+<script>addRow("tests","tests",1,256,"256 B",1764699112,"02/12/2025, 23:41:52");</script>
+<script>addRow(".gitignore",".gitignore",0,438,"438 B",1764412198,"29/11/2025, 15:59:58");</script>
+<script>addRow("guess_simulator_complete.py","guess_simulator_complete.py",0,49654,"48.5 kB",1764656986,"02/12/2025, 11:59:46");</script>
+<script>addRow("ORGANIZATION_COMPLETE.md","ORGANIZATION_COMPLETE.md",0,2089,"2.0 kB",1764518832,"30/11/2025, 21:37:12");</script>
+<script>addRow("pyproject.toml","pyproject.toml",0,647,"647 B",1764520604,"30/11/2025, 22:06:44");</script>
+<script>addRow("README.md","README.md",0,11295,"11.0 kB",1764857745,"04/12/2025, 19:45:45");</script>
